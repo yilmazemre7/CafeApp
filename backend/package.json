@@ -1,0 +1,29 @@
+{
+  "name": "mysweethistories-backend",
+  "version": "1.0.0",
+  "description": "MySweetHistories Backend API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["api", "backend", "node", "express"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "multer": "^1.4.5-lts.1",
+    "@supabase/supabase-js": "^2.45.4",
+    "aws-sdk": "^2.1691.0",
+    "uuid": "^10.0.0",
+    "qrcode": "^1.5.4",
+    "helmet": "^8.0.0",
+    "express-rate-limit": "^7.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
